@@ -1,0 +1,26 @@
+{
+  "name": "fleet-disruption-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "telemetry": "tsx src/producers/telemetry.ts",
+    "verify:telemetry": "tsx src/verify-telemetry.ts",
+    "consume:telemetry": "tsx src/consumers/telemetryConsumer.ts",
+    "consume:alerts": "tsx src/consumers/alertConsumer.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.41.0",
+    "ioredis": "^6.1.1",
+    "kafkajs": "^2.2.4",
+    "pg": "^8.14.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
