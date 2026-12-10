@@ -8,9 +8,11 @@
     "telemetry": "tsx src/producers/telemetry.ts",
     "verify:telemetry": "tsx src/verify-telemetry.ts",
     "consume:telemetry": "tsx src/consumers/telemetryConsumer.ts",
-    "consume:alerts": "tsx src/consumers/alertConsumer.ts"
+    "consume:alerts": "tsx src/consumers/alertConsumer.ts",
+    "consume:triage": "tsx src/consumers/triageConsumer.ts"
   },
   "dependencies": {
+    "@google/genai": "^3.8.0",
     "dotenv": "^16.4.7",
     "drizzle-orm": "^0.41.0",
     "ioredis": "^6.1.1",
